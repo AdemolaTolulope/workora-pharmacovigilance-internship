@@ -20,14 +20,14 @@ workora-pharmacovigilance-internship/
 │   ├── signature.png          ← cleaned handwritten signature (transparent PNG, background removed)
 │   ├── signature_original_color.png
 │   └── offer_letter.jpg       ← Workora offer letter (20/11/2026)
-├── Task01_LinkedIn_Onboarding/
-├── Task02_ADR_Identification/          ✅ PDF submitted-ready
-├── Task03_ADR_Reporting/
-├── Task04_Causality_Assessment/
-├── Task05_Severity_Classification/
-├── Task06_ICSR/
-├── Task07_Risk_Management_Plan/
-├── Task08_PSMF_Summary/
+├── Task01_LinkedIn_Onboarding/         ✅ Submitted — Under Review
+├── Task02_ADR_Identification/          ✅ PDF ready (signed)
+├── Task03_ADR_Reporting/               ✅ PDF ready (signed)
+├── Task04_Causality_Assessment/        ✅ PDF ready (signed)
+├── Task05_Severity_Classification/     ✅ PDF ready (signed)
+├── Task06_ICSR/                        ✅ PDF ready (signed)
+├── Task07_Risk_Management_Plan/        ✅ PDF ready (signed)
+├── Task08_PSMF_Summary/                ⬜ Pending
 ├── calendar_reminders.ics     ← import to Google Calendar for daily reminders
 └── TASK_TRACKER.md            ← 30-day plan, one task focus per day
 ```
@@ -42,11 +42,11 @@ workora-pharmacovigilance-internship/
 |---|------|--------|--------|-------------|
 | 1 | Platform Onboarding & Offer Letter Acceptance (LinkedIn post) | Task01_LinkedIn_Onboarding | ✅ Submitted — Under Review | 21 Nov 2026 |
 | 2 | ADR Identification Basics | Task02_ADR_Identification | ✅ PDF ready (signed) | 22 Nov 2026 |
-| 3 | ADR Reporting & Documentation | Task03_ADR_Reporting | ⬜ Pending | 24 Nov 2026 |
-| 4 | Causality Assessment (Naranjo / WHO-UMC) | Task04_Causality_Assessment | ⬜ Pending | 26 Nov 2026 |
-| 5 | Severity & Case Classification (ICH E2A) | Task05_Severity_Classification | ⬜ Pending | 28 Nov 2026 |
-| 6 | Individual Case Safety Report (ICSR + MedDRA) | Task06_ICSR | ⬜ Pending | 02 Dec 2026 |
-| 7 | Risk Management Plan (RMP) | Task07_Risk_Management_Plan | ⬜ Pending | 08 Dec 2026 |
+| 3 | ADR Reporting & Documentation | Task03_ADR_Reporting | ✅ PDF ready (signed) | 24 Nov 2026 |
+| 4 | Causality Assessment (Naranjo / WHO-UMC) | Task04_Causality_Assessment | ✅ PDF ready (signed) | 26 Nov 2026 |
+| 5 | Severity & Case Classification (ICH E2A) | Task05_Severity_Classification | ✅ PDF ready (signed) | 28 Nov 2026 |
+| 6 | Individual Case Safety Report (ICSR + MedDRA) | Task06_ICSR | ✅ PDF ready (signed) | 30 Nov 2026 |
+| 7 | Risk Management Plan (RMP) | Task07_Risk_Management_Plan | ✅ PDF ready (signed) | 30 Nov 2026 |
 | 8 | Final PSMF Summary | Task08_PSMF_Summary | ⬜ Pending | 15 Dec 2026 |
 | — | Buffer / review / submit all on Workora | — | ⬜ | 16–20 Dec 2026 |
 

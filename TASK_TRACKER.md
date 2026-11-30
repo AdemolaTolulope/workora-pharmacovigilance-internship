@@ -9,17 +9,17 @@ Rule: **One main task per day.** Even if you finish early, use the rest of the d
 | Sat 21 Nov | Day 1 | **Task 1: LinkedIn onboarding** — post offer letter, tag @Workora Labs, submit post URL | ✅ LinkedIn URL submitted — Under Review | `Task01: LinkedIn post URL + offer letter` |
 | Sun 22 Nov | Day 2 | **Task 2: ADR Identification** — review 18 cases, master table | ✅ PDF ready (signed) — submit on Workora | `Task02: ADR Identification PDF (18 cases)` |
 | Mon 23 Nov | Day 3 | Task 2 review + Task 3 pack download | Task 3 pack downloaded | `Task03: pack downloaded, plan` |
-| Tue 24 Nov | Day 4 | **Task 3: ADR Reporting** — Yellow Card / MedWatch form | Reporting form PDF | `Task03: ADR Reporting form` |
-| Wed 25 Nov | Day 5 | Task 3 polish + submit | Submitted | `Task03: final` |
-| Thu 26 Nov | Day 6 | **Task 4: Causality (Naranjo)** — score Limited cases from Task 2 | Naranjo worksheet + justification PDF | `Task04: Naranjo scoring` |
-| Fri 27 Nov | Day 7 | Task 4 polish + submit | Submitted | `Task04: final` |
-| Sat 28 Nov | Day 8 | **Task 5: Severity Classification** — 5 cases, Serious vs Non-Serious matrix | Classification report PDF | `Task05: classification matrix` |
-| Sun 29 Nov | Day 9 | Task 5 polish + submit | Submitted | `Task05: final` |
-| Mon 30 Nov | Day 10 | Buffer / catch-up | — | `chore: progress update` |
-| Tue 01 Dec | Day 11 | **Task 6: ICSR** — MedDRA PT/SOC mapping, narrative | ICSR narrative PDF | `Task06: ICSR draft` |
-| Wed 02 Dec | Day 12 | Task 6 polish + submit | Submitted | `Task06: final` |
+| Tue 24 Nov | Day 4 | **Task 3: ADR Reporting** — Yellow Card / MedWatch form | ✅ PDF ready (signed, 18 forms) | `Task03: ADR Reporting form` |
+| Wed 25 Nov | Day 5 | Task 3 polish + submit | ✅ Pushed to GitHub | `Task03: final` |
+| Thu 26 Nov | Day 6 | **Task 4: Causality (Naranjo)** — score 20 cases | ✅ PDF ready (signed, 20 cases) | `Task04: Naranjo scoring` |
+| Fri 27 Nov | Day 7 | Task 4 polish + submit | ✅ Pushed to GitHub | `Task04: final` |
+| Sat 28 Nov | Day 8 | **Task 5: Severity Classification** — 25 cases, Serious vs Non-Serious matrix | ✅ PDF ready (signed, 25 cases) | `Task05: classification matrix` |
+| Sun 29 Nov | Day 9 | Task 5 polish + submit | ✅ Ready to push & submit | `Task05: final` |
+| Mon 30 Nov | Day 10 | **Task 6 (ICSR) + Task 7 (RMP)** completed ahead of schedule | ✅ Both PDFs ready (signed) | `Task06 & Task07: ICSR + RMP` |
+| Tue 01 Dec | Day 11 | **Task 6: ICSR** — review & submit on Workora | ✅ PDF ready (signed, 12 ICSRs) | `Task06: ICSR draft` |
+| Wed 02 Dec | Day 12 | Task 6 submit confirmation | Ready | `Task06: final` |
 | Thu 03 Dec | Day 13 | Buffer | — | `chore: progress update` |
-| Fri 04 Dec | Day 14 | **Task 7: RMP** — safety spec, PV plan, risk minimisation | RMP executive overview PDF | `Task07: RMP draft` |
+| Fri 04 Dec | Day 14 | **Task 7: RMP** — review & submit on Workora | ✅ PDF ready (signed, 320 reports) | `Task07: RMP draft` |
 | Sat 05 Dec | Day 15 | Task 7 polish | — | `Task07: polish` |
 | Sun 06 Dec | Day 16 | Buffer | — | `chore: progress update` |
 | Mon 07 Dec | Day 17 | Task 7 final + submit | Submitted | `Task07: final` |
