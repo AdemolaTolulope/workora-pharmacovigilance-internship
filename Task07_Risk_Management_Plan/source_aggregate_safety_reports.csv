@@ -1,0 +1,321 @@
+ReportID,ReceivedDate,PatientAge,PatientGender,SuspectedDrug,Dose,Route,Indication,AdverseReaction,ReactionOnsetDays,Serious,SeriousnessCriterion,Expectedness,Outcome,Dechallenge,Rechallenge,ReporterType,Country
+SYN-ADR-00001,2026-04-04,18,Female,Omeprazole,10 mg,Intravenous,Anxiety,Headache,28,Yes,Other medically important condition,Known,Unknown,Positive,Positive,Pharmacist,India
+SYN-ADR-00002,2026-05-20,21,Male,Losartan,10 mg,Intravenous,Pain,Fatigue,31,No,Not serious,Unexpected,Unknown,Unknown,Negative,Physician,India
+SYN-ADR-00003,2026-05-28,18,Unknown,Ciprofloxacin,500 mg,Intravenous,Pain,Tendon pain,30,No,Not serious,Known,Not recovered,Positive,Negative,Pharmacist,India
+SYN-ADR-00004,2026-04-15,77,Female,Metformin,500 mg,Oral,Hypertension,Nausea,29,No,Not serious,Known,Recovering,Unknown,Positive,Physician,India
+SYN-ADR-00005,2026-08-20,64,Unknown,Amlodipine,5 mg,Oral,Anxiety,Peripheral oedema,14,No,Not serious,Known,Not recovered,Positive,Positive,Consumer,India
+SYN-ADR-00006,2026-02-11,42,Unknown,Amlodipine,5 mg,Intravenous,Anxiety,Peripheral oedema,33,No,Not serious,Known,Not recovered,Positive,Positive,Pharmacist,India
+SYN-ADR-00007,2026-08-06,62,Male,Atorvastatin,10 mg,Oral,Anxiety,Myalgia,21,No,Not serious,Known,Not recovered,Positive,Negative,Consumer,India
+SYN-ADR-00008,2026-05-04,24,Male,Ciprofloxacin,5 mg,Intravenous,Diabetes,Tendon pain,22,No,Not serious,Known,Unknown,Positive,Negative,Pharmacist,India
+SYN-ADR-00009,2026-08-18,43,Unknown,Omeprazole,10 mg,Oral,Pain,Headache,32,No,Not serious,Known,Unknown,Positive,Not done,Physician,India
+SYN-ADR-00010,2026-06-16,24,Male,Amoxicillin,5 mg,Oral,Pain,Rash,17,No,Not serious,Known,Not recovered,Negative,Negative,Physician,India
+SYN-ADR-00011,2026-06-22,82,Unknown,Amlodipine,500 mg,Oral,Diabetes,Peripheral oedema,34,Yes,Other medically important condition,Known,Recovered,Negative,Negative,Pharmacist,India
+SYN-ADR-00012,2026-08-11,60,Female,Amlodipine,10 mg,Intravenous,Infection,Peripheral oedema,15,Yes,Hospitalisation,Known,Recovered,Unknown,Not done,Physician,India
+SYN-ADR-00013,2026-06-09,51,Female,Losartan,10 mg,Intravenous,Hypertension,Fatigue,31,No,Not serious,Unexpected,Not recovered,Negative,Positive,Pharmacist,India
+SYN-ADR-00014,2026-08-18,30,Male,Amoxicillin,20 mg,Intravenous,Infection,Rash,21,No,Not serious,Known,Recovered,Positive,Positive,Consumer,India
+SYN-ADR-00015,2026-07-31,39,Female,Omeprazole,10 mg,Intravenous,Diabetes,Headache,29,No,Not serious,Known,Recovering,Unknown,Negative,Physician,India
+SYN-ADR-00016,2026-04-26,49,Female,Losartan,10 mg,Intravenous,Pain,Fatigue,35,No,Not serious,Unexpected,Not recovered,Negative,Not done,Pharmacist,India
+SYN-ADR-00017,2026-04-28,30,Male,Omeprazole,5 mg,Intravenous,Anxiety,Headache,19,No,Not serious,Known,Unknown,Positive,Negative,Pharmacist,India
+SYN-ADR-00018,2026-01-10,39,Unknown,Ciprofloxacin,5 mg,Oral,Anxiety,Tendon pain,21,No,Not serious,Known,Recovering,Unknown,Positive,Physician,India
+SYN-ADR-00019,2026-01-03,50,Male,Amlodipine,5 mg,Intravenous,Diabetes,Peripheral oedema,8,No,Not serious,Known,Recovered,Negative,Negative,Pharmacist,India
+SYN-ADR-00020,2026-08-10,76,Female,Omeprazole,20 mg,Oral,Anxiety,Headache,6,Yes,Hospitalisation,Known,Recovering,Negative,Negative,Consumer,India
+SYN-ADR-00021,2026-01-21,66,Unknown,Losartan,500 mg,Oral,Diabetes,Fatigue,0,No,Not serious,Unexpected,Recovered,Negative,Not done,Consumer,India
+SYN-ADR-00022,2026-04-22,37,Female,Omeprazole,20 mg,Oral,Hypertension,Headache,23,No,Not serious,Known,Unknown,Negative,Negative,Pharmacist,India
+SYN-ADR-00023,2026-01-13,33,Female,Sertraline,500 mg,Intravenous,Pain,Dizziness,0,No,Not serious,Known,Unknown,Negative,Negative,Pharmacist,India
+SYN-ADR-00024,2026-07-09,50,Female,Losartan,5 mg,Oral,Infection,Fatigue,28,No,Not serious,Unexpected,Unknown,Negative,Positive,Consumer,India
+SYN-ADR-00025,2026-03-02,48,Unknown,Ciprofloxacin,10 mg,Oral,Pain,Tendon pain,31,No,Not serious,Known,Not recovered,Positive,Negative,Physician,India
+SYN-ADR-00026,2026-01-16,61,Unknown,Ciprofloxacin,20 mg,Intravenous,Infection,Tendon pain,29,Yes,Hospitalisation,Known,Recovering,Positive,Positive,Consumer,India
+SYN-ADR-00027,2026-05-10,53,Unknown,Sertraline,10 mg,Intravenous,Anxiety,Dizziness,30,No,Not serious,Known,Not recovered,Positive,Negative,Pharmacist,India
+SYN-ADR-00028,2026-03-25,87,Male,Atorvastatin,10 mg,Intravenous,Pain,Myalgia,18,No,Not serious,Known,Not recovered,Negative,Not done,Pharmacist,India
+SYN-ADR-00029,2026-06-09,39,Unknown,Amlodipine,500 mg,Oral,Pain,Peripheral oedema,0,Yes,Hospitalisation,Known,Recovered,Positive,Positive,Pharmacist,India
+SYN-ADR-00030,2026-08-02,22,Unknown,Sertraline,500 mg,Intravenous,Pain,Dizziness,9,No,Not serious,Known,Unknown,Positive,Negative,Pharmacist,India
+SYN-ADR-00031,2026-07-01,37,Male,Ciprofloxacin,500 mg,Intravenous,Diabetes,Tendon pain,13,No,Not serious,Known,Recovered,Unknown,Not done,Consumer,India
+SYN-ADR-00032,2026-03-24,77,Unknown,Sertraline,500 mg,Oral,Infection,Dizziness,19,No,Not serious,Known,Not recovered,Positive,Positive,Physician,India
+SYN-ADR-00033,2026-04-18,27,Male,Amlodipine,500 mg,Oral,Hypertension,Peripheral oedema,28,No,Not serious,Known,Recovering,Negative,Not done,Consumer,India
+SYN-ADR-00034,2026-05-19,37,Male,Ciprofloxacin,5 mg,Intravenous,Hypertension,Tendon pain,9,No,Not serious,Known,Not recovered,Positive,Positive,Consumer,India
+SYN-ADR-00035,2026-03-05,24,Female,Omeprazole,20 mg,Oral,Pain,Headache,33,Yes,Hospitalisation,Known,Unknown,Negative,Not done,Consumer,India
+SYN-ADR-00036,2026-06-09,32,Female,Losartan,500 mg,Oral,Pain,Fatigue,29,No,Not serious,Unexpected,Not recovered,Negative,Negative,Pharmacist,India
+SYN-ADR-00037,2026-04-15,71,Female,Atorvastatin,500 mg,Oral,Infection,Myalgia,17,No,Not serious,Known,Unknown,Negative,Not done,Physician,India
+SYN-ADR-00038,2026-08-23,76,Male,Amlodipine,5 mg,Oral,Infection,Peripheral oedema,3,Yes,Hospitalisation,Known,Recovered,Negative,Not done,Consumer,India
+SYN-ADR-00039,2026-04-19,73,Female,Amlodipine,5 mg,Intravenous,Anxiety,Peripheral oedema,12,No,Not serious,Known,Recovering,Negative,Not done,Consumer,India
+SYN-ADR-00040,2026-07-25,80,Female,Losartan,5 mg,Oral,Infection,Fatigue,0,No,Not serious,Unexpected,Recovered,Positive,Not done,Pharmacist,India
+SYN-ADR-00041,2026-01-05,33,Unknown,Sertraline,10 mg,Oral,Anxiety,Dizziness,34,No,Not serious,Known,Unknown,Unknown,Not done,Physician,India
+SYN-ADR-00042,2026-03-31,68,Male,Ciprofloxacin,10 mg,Intravenous,Hypertension,Tendon pain,15,No,Not serious,Known,Recovered,Positive,Negative,Pharmacist,India
+SYN-ADR-00043,2026-08-02,23,Male,Amlodipine,5 mg,Intravenous,Infection,Peripheral oedema,11,No,Not serious,Known,Recovered,Unknown,Positive,Pharmacist,India
+SYN-ADR-00044,2026-06-19,64,Unknown,Amlodipine,10 mg,Oral,Diabetes,Peripheral oedema,18,Yes,Other medically important condition,Known,Recovering,Unknown,Not done,Consumer,India
+SYN-ADR-00045,2026-02-20,85,Female,Ciprofloxacin,10 mg,Intravenous,Anxiety,Tendon pain,12,No,Not serious,Known,Not recovered,Positive,Not done,Consumer,India
+SYN-ADR-00046,2026-06-07,68,Female,Atorvastatin,10 mg,Intravenous,Infection,Myalgia,0,Yes,Other medically important condition,Known,Recovering,Positive,Not done,Physician,India
+SYN-ADR-00047,2026-01-04,48,Female,Amlodipine,5 mg,Oral,Hypertension,Peripheral oedema,31,No,Not serious,Known,Not recovered,Positive,Negative,Physician,India
+SYN-ADR-00048,2026-07-18,45,Unknown,Atorvastatin,5 mg,Oral,Hypertension,Myalgia,6,No,Not serious,Known,Unknown,Negative,Not done,Consumer,India
+SYN-ADR-00049,2026-01-29,72,Male,Amlodipine,500 mg,Oral,Pain,Peripheral oedema,13,No,Not serious,Known,Recovering,Unknown,Not done,Physician,India
+SYN-ADR-00050,2026-04-27,47,Female,Metformin,20 mg,Intravenous,Diabetes,Nausea,10,No,Not serious,Known,Recovered,Unknown,Positive,Consumer,India
+SYN-ADR-00051,2026-04-20,61,Female,Omeprazole,500 mg,Intravenous,Pain,Headache,2,No,Not serious,Known,Recovered,Unknown,Negative,Physician,India
+SYN-ADR-00052,2026-04-24,44,Female,Amlodipine,10 mg,Oral,Diabetes,Peripheral oedema,2,No,Not serious,Known,Recovering,Positive,Not done,Consumer,India
+SYN-ADR-00053,2026-08-22,84,Male,Amlodipine,5 mg,Oral,Hypertension,Peripheral oedema,15,No,Not serious,Known,Recovering,Unknown,Positive,Consumer,India
+SYN-ADR-00054,2026-01-28,34,Male,Atorvastatin,20 mg,Oral,Pain,Myalgia,22,No,Not serious,Known,Unknown,Unknown,Positive,Consumer,India
+SYN-ADR-00055,2026-01-02,82,Male,Losartan,5 mg,Intravenous,Infection,Fatigue,4,No,Not serious,Unexpected,Unknown,Positive,Not done,Pharmacist,India
+SYN-ADR-00056,2026-03-15,64,Unknown,Amlodipine,10 mg,Intravenous,Anxiety,Peripheral oedema,27,No,Not serious,Known,Recovering,Positive,Negative,Physician,India
+SYN-ADR-00057,2026-04-15,32,Unknown,Amlodipine,5 mg,Oral,Diabetes,Peripheral oedema,12,No,Not serious,Known,Unknown,Positive,Negative,Consumer,India
+SYN-ADR-00058,2026-08-06,76,Male,Atorvastatin,5 mg,Oral,Anxiety,Myalgia,34,No,Not serious,Known,Not recovered,Negative,Negative,Pharmacist,India
+SYN-ADR-00059,2026-03-23,30,Unknown,Ciprofloxacin,10 mg,Intravenous,Infection,Tendon pain,8,No,Not serious,Known,Not recovered,Positive,Positive,Physician,India
+SYN-ADR-00060,2026-02-24,74,Unknown,Sertraline,10 mg,Intravenous,Infection,Dizziness,7,Yes,Other medically important condition,Known,Unknown,Negative,Positive,Consumer,India
+SYN-ADR-00061,2026-04-28,52,Unknown,Metformin,5 mg,Oral,Diabetes,Nausea,11,No,Not serious,Known,Not recovered,Negative,Negative,Pharmacist,India
+SYN-ADR-00062,2026-01-12,46,Female,Atorvastatin,20 mg,Intravenous,Hypertension,Myalgia,9,No,Not serious,Known,Recovered,Positive,Not done,Consumer,India
+SYN-ADR-00063,2026-08-24,79,Unknown,Losartan,500 mg,Intravenous,Diabetes,Fatigue,1,Yes,Other medically important condition,Unexpected,Unknown,Negative,Positive,Consumer,India
+SYN-ADR-00064,2026-03-29,86,Unknown,Metformin,500 mg,Oral,Infection,Nausea,24,No,Not serious,Known,Recovered,Positive,Not done,Physician,India
+SYN-ADR-00065,2026-05-23,23,Female,Amoxicillin,20 mg,Oral,Diabetes,Rash,25,No,Not serious,Known,Recovering,Unknown,Not done,Consumer,India
+SYN-ADR-00066,2026-01-04,58,Unknown,Metformin,5 mg,Oral,Anxiety,Nausea,4,No,Not serious,Known,Not recovered,Unknown,Negative,Consumer,India
+SYN-ADR-00067,2026-03-20,41,Female,Losartan,20 mg,Oral,Hypertension,Fatigue,10,No,Not serious,Unexpected,Not recovered,Positive,Positive,Pharmacist,India
+SYN-ADR-00068,2026-07-15,25,Female,Sertraline,500 mg,Oral,Infection,Dizziness,14,No,Not serious,Known,Recovering,Unknown,Positive,Pharmacist,India
+SYN-ADR-00069,2026-08-18,48,Male,Omeprazole,20 mg,Oral,Hypertension,Headache,12,No,Not serious,Known,Unknown,Negative,Positive,Consumer,India
+SYN-ADR-00070,2026-05-13,47,Unknown,Omeprazole,20 mg,Oral,Anxiety,Headache,20,Yes,Other medically important condition,Known,Recovered,Negative,Negative,Pharmacist,India
+SYN-ADR-00071,2026-02-25,84,Female,Ciprofloxacin,10 mg,Oral,Pain,Tendon pain,30,No,Not serious,Known,Recovered,Positive,Not done,Pharmacist,India
+SYN-ADR-00072,2026-03-10,71,Female,Losartan,10 mg,Intravenous,Pain,Fatigue,24,No,Not serious,Unexpected,Recovering,Positive,Negative,Consumer,India
+SYN-ADR-00073,2026-01-10,24,Female,Losartan,10 mg,Intravenous,Hypertension,Fatigue,31,No,Not serious,Unexpected,Not recovered,Negative,Positive,Consumer,India
+SYN-ADR-00074,2026-06-30,84,Unknown,Omeprazole,20 mg,Intravenous,Hypertension,Headache,23,No,Not serious,Known,Recovered,Unknown,Not done,Physician,India
+SYN-ADR-00075,2026-01-24,57,Male,Metformin,5 mg,Intravenous,Pain,Nausea,29,No,Not serious,Known,Recovered,Unknown,Negative,Physician,India
+SYN-ADR-00076,2026-02-07,55,Unknown,Omeprazole,5 mg,Oral,Anxiety,Headache,26,No,Not serious,Known,Unknown,Unknown,Negative,Consumer,India
+SYN-ADR-00077,2026-01-20,72,Unknown,Atorvastatin,10 mg,Oral,Pain,Myalgia,24,No,Not serious,Known,Unknown,Positive,Not done,Physician,India
+SYN-ADR-00078,2026-01-16,18,Unknown,Amlodipine,10 mg,Oral,Pain,Peripheral oedema,1,No,Not serious,Known,Recovered,Unknown,Not done,Pharmacist,India
+SYN-ADR-00079,2026-03-23,86,Male,Amoxicillin,10 mg,Oral,Diabetes,Rash,33,No,Not serious,Known,Not recovered,Positive,Not done,Physician,India
+SYN-ADR-00080,2026-05-23,68,Male,Atorvastatin,5 mg,Oral,Hypertension,Myalgia,18,No,Not serious,Known,Not recovered,Positive,Not done,Physician,India
+SYN-ADR-00081,2026-03-16,23,Female,Ciprofloxacin,5 mg,Intravenous,Infection,Tendon pain,7,Yes,Other medically important condition,Known,Not recovered,Negative,Negative,Pharmacist,India
+SYN-ADR-00082,2026-06-21,74,Male,Atorvastatin,20 mg,Intravenous,Infection,Myalgia,2,No,Not serious,Known,Not recovered,Unknown,Positive,Consumer,India
+SYN-ADR-00083,2026-03-19,22,Unknown,Omeprazole,500 mg,Oral,Hypertension,Headache,2,No,Not serious,Known,Recovering,Unknown,Not done,Consumer,India
+SYN-ADR-00084,2026-05-30,48,Male,Losartan,500 mg,Intravenous,Anxiety,Fatigue,24,No,Not serious,Unexpected,Recovered,Negative,Not done,Pharmacist,India
+SYN-ADR-00085,2026-04-23,59,Unknown,Amoxicillin,20 mg,Intravenous,Infection,Rash,20,No,Not serious,Known,Recovering,Unknown,Not done,Consumer,India
+SYN-ADR-00086,2026-04-13,85,Female,Amoxicillin,5 mg,Intravenous,Pain,Rash,12,No,Not serious,Known,Recovering,Positive,Negative,Pharmacist,India
+SYN-ADR-00087,2026-05-05,45,Female,Ciprofloxacin,5 mg,Oral,Pain,Tendon pain,15,No,Not serious,Known,Not recovered,Negative,Negative,Consumer,India
+SYN-ADR-00088,2026-06-17,29,Female,Amoxicillin,500 mg,Oral,Infection,Rash,15,No,Not serious,Known,Recovered,Unknown,Not done,Physician,India
+SYN-ADR-00089,2026-06-08,33,Unknown,Metformin,20 mg,Intravenous,Infection,Nausea,15,No,Not serious,Known,Recovering,Negative,Not done,Pharmacist,India
+SYN-ADR-00090,2026-03-28,31,Female,Amlodipine,10 mg,Intravenous,Diabetes,Peripheral oedema,21,No,Not serious,Known,Unknown,Positive,Negative,Physician,India
+SYN-ADR-00091,2026-02-04,56,Female,Metformin,5 mg,Intravenous,Pain,Nausea,10,No,Not serious,Known,Recovered,Unknown,Not done,Pharmacist,India
+SYN-ADR-00092,2026-06-15,64,Female,Amoxicillin,20 mg,Intravenous,Anxiety,Rash,14,No,Not serious,Known,Recovered,Negative,Not done,Physician,India
+SYN-ADR-00093,2026-06-01,38,Male,Atorvastatin,500 mg,Intravenous,Diabetes,Myalgia,5,No,Not serious,Known,Not recovered,Positive,Negative,Consumer,India
+SYN-ADR-00094,2026-02-22,52,Male,Atorvastatin,10 mg,Oral,Hypertension,Myalgia,12,No,Not serious,Known,Recovered,Negative,Positive,Pharmacist,India
+SYN-ADR-00095,2026-07-03,26,Unknown,Omeprazole,20 mg,Intravenous,Anxiety,Headache,3,Yes,Other medically important condition,Known,Recovering,Positive,Not done,Consumer,India
+SYN-ADR-00096,2026-07-27,71,Female,Amlodipine,500 mg,Intravenous,Diabetes,Peripheral oedema,12,Yes,Hospitalisation,Known,Recovered,Negative,Not done,Pharmacist,India
+SYN-ADR-00097,2026-02-05,48,Male,Ciprofloxacin,20 mg,Intravenous,Hypertension,Tendon pain,30,Yes,Other medically important condition,Known,Recovering,Positive,Negative,Physician,India
+SYN-ADR-00098,2026-05-08,43,Female,Ciprofloxacin,10 mg,Intravenous,Pain,Tendon pain,33,No,Not serious,Known,Recovering,Negative,Not done,Pharmacist,India
+SYN-ADR-00099,2026-02-06,51,Male,Amlodipine,10 mg,Oral,Infection,Peripheral oedema,27,No,Not serious,Known,Unknown,Unknown,Negative,Pharmacist,India
+SYN-ADR-00100,2026-04-24,58,Female,Metformin,10 mg,Intravenous,Pain,Nausea,34,No,Not serious,Known,Not recovered,Positive,Positive,Pharmacist,India
+SYN-ADR-00101,2026-06-07,87,Male,Atorvastatin,10 mg,Oral,Infection,Myalgia,30,No,Not serious,Known,Unknown,Unknown,Not done,Consumer,India
+SYN-ADR-00102,2026-02-03,42,Male,Atorvastatin,10 mg,Oral,Diabetes,Myalgia,6,Yes,Hospitalisation,Known,Recovered,Positive,Negative,Consumer,India
+SYN-ADR-00103,2026-08-10,74,Male,Amlodipine,500 mg,Intravenous,Hypertension,Peripheral oedema,33,No,Not serious,Known,Unknown,Positive,Positive,Consumer,India
+SYN-ADR-00104,2026-07-22,59,Male,Amlodipine,10 mg,Oral,Hypertension,Peripheral oedema,14,No,Not serious,Known,Not recovered,Negative,Negative,Physician,India
+SYN-ADR-00105,2026-01-07,55,Male,Atorvastatin,20 mg,Oral,Hypertension,Myalgia,26,No,Not serious,Known,Recovered,Positive,Positive,Pharmacist,India
+SYN-ADR-00106,2026-08-13,53,Female,Amlodipine,20 mg,Intravenous,Anxiety,Peripheral oedema,11,No,Not serious,Known,Recovered,Positive,Negative,Pharmacist,India
+SYN-ADR-00107,2026-03-26,88,Male,Amoxicillin,500 mg,Intravenous,Anxiety,Rash,14,No,Not serious,Known,Recovered,Unknown,Not done,Pharmacist,India
+SYN-ADR-00108,2026-04-10,76,Female,Metformin,5 mg,Intravenous,Hypertension,Nausea,9,No,Not serious,Known,Not recovered,Unknown,Positive,Pharmacist,India
+SYN-ADR-00109,2026-07-25,30,Male,Losartan,10 mg,Intravenous,Anxiety,Fatigue,4,No,Not serious,Unexpected,Unknown,Unknown,Positive,Pharmacist,India
+SYN-ADR-00110,2026-04-21,30,Unknown,Amoxicillin,10 mg,Oral,Hypertension,Rash,32,No,Not serious,Known,Recovered,Positive,Not done,Consumer,India
+SYN-ADR-00111,2026-03-29,63,Unknown,Sertraline,20 mg,Intravenous,Pain,Dizziness,12,Yes,Hospitalisation,Known,Recovered,Unknown,Positive,Physician,India
+SYN-ADR-00112,2026-07-18,57,Female,Omeprazole,20 mg,Oral,Pain,Headache,7,Yes,Other medically important condition,Known,Recovered,Unknown,Negative,Pharmacist,India
+SYN-ADR-00113,2026-06-13,68,Female,Omeprazole,500 mg,Oral,Diabetes,Headache,30,No,Not serious,Known,Recovering,Positive,Not done,Pharmacist,India
+SYN-ADR-00114,2026-01-02,38,Male,Ciprofloxacin,20 mg,Intravenous,Diabetes,Tendon pain,17,No,Not serious,Known,Unknown,Unknown,Positive,Consumer,India
+SYN-ADR-00115,2026-04-12,88,Male,Amoxicillin,20 mg,Intravenous,Hypertension,Rash,12,No,Not serious,Known,Recovered,Unknown,Negative,Consumer,India
+SYN-ADR-00116,2026-05-24,34,Unknown,Atorvastatin,10 mg,Oral,Anxiety,Myalgia,4,No,Not serious,Known,Unknown,Negative,Negative,Pharmacist,India
+SYN-ADR-00117,2026-06-20,60,Female,Amoxicillin,20 mg,Intravenous,Anxiety,Rash,27,No,Not serious,Known,Recovered,Positive,Positive,Physician,India
+SYN-ADR-00118,2026-04-21,31,Unknown,Amlodipine,10 mg,Oral,Hypertension,Peripheral oedema,20,No,Not serious,Known,Recovered,Negative,Negative,Pharmacist,India
+SYN-ADR-00119,2026-01-26,75,Female,Amlodipine,5 mg,Oral,Pain,Peripheral oedema,32,No,Not serious,Known,Recovered,Negative,Negative,Physician,India
+SYN-ADR-00120,2026-01-23,87,Unknown,Ciprofloxacin,20 mg,Oral,Infection,Tendon pain,28,No,Not serious,Known,Not recovered,Positive,Not done,Pharmacist,India
+SYN-ADR-00121,2026-04-07,54,Male,Metformin,500 mg,Intravenous,Diabetes,Nausea,8,No,Not serious,Known,Not recovered,Positive,Positive,Consumer,India
+SYN-ADR-00122,2026-03-01,25,Unknown,Amoxicillin,20 mg,Intravenous,Hypertension,Rash,23,No,Not serious,Known,Unknown,Positive,Positive,Pharmacist,India
+SYN-ADR-00123,2026-04-22,67,Male,Metformin,500 mg,Intravenous,Diabetes,Nausea,15,No,Not serious,Known,Recovering,Unknown,Positive,Consumer,India
+SYN-ADR-00124,2026-05-16,59,Male,Amoxicillin,20 mg,Intravenous,Diabetes,Rash,31,No,Not serious,Known,Recovered,Positive,Positive,Physician,India
+SYN-ADR-00125,2026-06-17,54,Unknown,Losartan,10 mg,Intravenous,Anxiety,Fatigue,19,No,Not serious,Unexpected,Recovering,Unknown,Negative,Physician,India
+SYN-ADR-00126,2026-03-04,36,Unknown,Metformin,5 mg,Intravenous,Pain,Nausea,9,No,Not serious,Known,Recovered,Positive,Not done,Consumer,India
+SYN-ADR-00127,2026-05-19,67,Female,Omeprazole,10 mg,Intravenous,Hypertension,Headache,23,No,Not serious,Known,Unknown,Positive,Negative,Consumer,India
+SYN-ADR-00128,2026-07-11,60,Unknown,Sertraline,10 mg,Oral,Diabetes,Dizziness,21,No,Not serious,Known,Not recovered,Unknown,Not done,Consumer,India
+SYN-ADR-00129,2026-03-26,72,Male,Atorvastatin,5 mg,Intravenous,Pain,Myalgia,24,Yes,Hospitalisation,Known,Not recovered,Negative,Not done,Pharmacist,India
+SYN-ADR-00130,2026-05-23,84,Male,Sertraline,5 mg,Oral,Anxiety,Dizziness,16,No,Not serious,Known,Recovered,Positive,Negative,Consumer,India
+SYN-ADR-00131,2026-04-14,64,Male,Omeprazole,20 mg,Intravenous,Hypertension,Headache,6,No,Not serious,Known,Recovering,Unknown,Not done,Consumer,India
+SYN-ADR-00132,2026-06-14,66,Male,Omeprazole,20 mg,Intravenous,Infection,Headache,34,No,Not serious,Known,Recovering,Positive,Positive,Physician,India
+SYN-ADR-00133,2026-02-07,85,Female,Losartan,20 mg,Intravenous,Hypertension,Fatigue,17,No,Not serious,Unexpected,Unknown,Negative,Not done,Physician,India
+SYN-ADR-00134,2026-04-20,77,Unknown,Amlodipine,5 mg,Intravenous,Pain,Peripheral oedema,8,No,Not serious,Known,Not recovered,Positive,Not done,Consumer,India
+SYN-ADR-00135,2026-07-12,57,Female,Amlodipine,10 mg,Intravenous,Pain,Peripheral oedema,12,No,Not serious,Known,Not recovered,Positive,Not done,Consumer,India
+SYN-ADR-00136,2026-06-15,44,Unknown,Ciprofloxacin,20 mg,Oral,Pain,Tendon pain,30,No,Not serious,Known,Unknown,Unknown,Negative,Consumer,India
+SYN-ADR-00137,2026-04-08,69,Unknown,Metformin,500 mg,Oral,Anxiety,Nausea,24,No,Not serious,Known,Unknown,Negative,Not done,Consumer,India
+SYN-ADR-00138,2026-03-25,57,Female,Amoxicillin,500 mg,Oral,Anxiety,Rash,19,No,Not serious,Known,Unknown,Positive,Not done,Consumer,India
+SYN-ADR-00139,2026-04-27,42,Female,Losartan,10 mg,Oral,Diabetes,Fatigue,22,No,Not serious,Unexpected,Recovered,Positive,Negative,Consumer,India
+SYN-ADR-00140,2026-03-04,71,Male,Omeprazole,500 mg,Intravenous,Pain,Headache,28,No,Not serious,Known,Not recovered,Unknown,Not done,Consumer,India
+SYN-ADR-00141,2026-01-16,18,Female,Omeprazole,10 mg,Intravenous,Diabetes,Headache,29,No,Not serious,Known,Recovered,Unknown,Negative,Physician,India
+SYN-ADR-00142,2026-07-16,34,Male,Metformin,20 mg,Oral,Hypertension,Nausea,13,No,Not serious,Known,Unknown,Negative,Not done,Pharmacist,India
+SYN-ADR-00143,2026-07-11,21,Female,Sertraline,500 mg,Intravenous,Anxiety,Dizziness,33,No,Not serious,Known,Unknown,Positive,Negative,Consumer,India
+SYN-ADR-00144,2026-08-06,20,Male,Atorvastatin,5 mg,Intravenous,Pain,Myalgia,18,No,Not serious,Known,Recovering,Negative,Not done,Consumer,India
+SYN-ADR-00145,2026-04-03,69,Female,Sertraline,500 mg,Oral,Hypertension,Dizziness,9,No,Not serious,Known,Recovering,Negative,Negative,Physician,India
+SYN-ADR-00146,2026-08-07,30,Unknown,Sertraline,20 mg,Intravenous,Diabetes,Dizziness,6,No,Not serious,Known,Unknown,Negative,Not done,Pharmacist,India
+SYN-ADR-00147,2026-07-13,41,Unknown,Losartan,20 mg,Oral,Anxiety,Fatigue,10,No,Not serious,Unexpected,Recovered,Positive,Negative,Pharmacist,India
+SYN-ADR-00148,2026-02-06,40,Female,Amoxicillin,5 mg,Oral,Pain,Rash,35,No,Not serious,Known,Recovering,Unknown,Negative,Consumer,India
+SYN-ADR-00149,2026-07-05,36,Unknown,Sertraline,10 mg,Intravenous,Hypertension,Dizziness,29,No,Not serious,Known,Recovering,Unknown,Negative,Pharmacist,India
+SYN-ADR-00150,2026-01-15,71,Male,Atorvastatin,20 mg,Oral,Infection,Myalgia,1,No,Not serious,Known,Not recovered,Negative,Negative,Consumer,India
+SYN-ADR-00151,2026-07-03,45,Unknown,Amlodipine,20 mg,Oral,Anxiety,Peripheral oedema,27,Yes,Other medically important condition,Known,Recovered,Unknown,Not done,Physician,India
+SYN-ADR-00152,2026-07-02,25,Unknown,Amoxicillin,10 mg,Oral,Diabetes,Rash,5,No,Not serious,Known,Not recovered,Negative,Not done,Consumer,India
+SYN-ADR-00153,2026-07-02,21,Female,Metformin,20 mg,Oral,Diabetes,Nausea,6,No,Not serious,Known,Recovering,Unknown,Not done,Pharmacist,India
+SYN-ADR-00154,2026-02-09,79,Male,Metformin,20 mg,Intravenous,Diabetes,Nausea,25,No,Not serious,Known,Not recovered,Negative,Positive,Physician,India
+SYN-ADR-00155,2026-08-13,50,Male,Amoxicillin,20 mg,Oral,Diabetes,Rash,23,No,Not serious,Known,Unknown,Unknown,Not done,Consumer,India
+SYN-ADR-00156,2026-07-11,23,Unknown,Atorvastatin,10 mg,Oral,Diabetes,Myalgia,35,No,Not serious,Known,Recovered,Negative,Negative,Pharmacist,India
+SYN-ADR-00157,2026-02-08,39,Female,Metformin,500 mg,Intravenous,Diabetes,Nausea,3,No,Not serious,Known,Recovered,Negative,Not done,Pharmacist,India
+SYN-ADR-00158,2026-05-19,71,Female,Ciprofloxacin,20 mg,Intravenous,Anxiety,Tendon pain,34,Yes,Other medically important condition,Known,Recovered,Positive,Positive,Physician,India
+SYN-ADR-00159,2026-05-12,41,Female,Amlodipine,5 mg,Oral,Infection,Peripheral oedema,13,No,Not serious,Known,Not recovered,Unknown,Not done,Consumer,India
+SYN-ADR-00160,2026-05-13,45,Female,Atorvastatin,20 mg,Oral,Infection,Myalgia,3,No,Not serious,Known,Unknown,Unknown,Negative,Physician,India
+SYN-ADR-00161,2026-02-26,54,Female,Sertraline,5 mg,Intravenous,Diabetes,Dizziness,21,No,Not serious,Known,Not recovered,Negative,Not done,Pharmacist,India
+SYN-ADR-00162,2026-03-29,18,Female,Sertraline,500 mg,Oral,Diabetes,Dizziness,23,Yes,Other medically important condition,Known,Recovering,Unknown,Negative,Physician,India
+SYN-ADR-00163,2026-02-18,75,Male,Amoxicillin,500 mg,Intravenous,Hypertension,Rash,11,No,Not serious,Known,Not recovered,Positive,Not done,Pharmacist,India
+SYN-ADR-00164,2026-06-18,83,Unknown,Amoxicillin,20 mg,Oral,Diabetes,Rash,30,No,Not serious,Known,Unknown,Unknown,Not done,Pharmacist,India
+SYN-ADR-00165,2026-04-13,60,Female,Omeprazole,20 mg,Oral,Infection,Headache,28,No,Not serious,Known,Unknown,Negative,Positive,Consumer,India
+SYN-ADR-00166,2026-03-08,73,Unknown,Atorvastatin,20 mg,Oral,Anxiety,Myalgia,22,No,Not serious,Known,Recovering,Unknown,Positive,Consumer,India
+SYN-ADR-00167,2026-01-06,37,Male,Ciprofloxacin,500 mg,Oral,Pain,Tendon pain,29,No,Not serious,Known,Unknown,Negative,Positive,Pharmacist,India
+SYN-ADR-00168,2026-01-13,55,Unknown,Amlodipine,10 mg,Intravenous,Hypertension,Peripheral oedema,5,No,Not serious,Known,Recovering,Negative,Not done,Pharmacist,India
+SYN-ADR-00169,2026-08-21,34,Male,Sertraline,20 mg,Intravenous,Infection,Dizziness,13,Yes,Other medically important condition,Known,Unknown,Negative,Not done,Consumer,India
+SYN-ADR-00170,2026-08-08,18,Unknown,Ciprofloxacin,5 mg,Oral,Hypertension,Tendon pain,27,No,Not serious,Known,Unknown,Positive,Not done,Pharmacist,India
+SYN-ADR-00171,2026-02-28,82,Male,Atorvastatin,10 mg,Intravenous,Pain,Myalgia,15,No,Not serious,Known,Recovering,Unknown,Positive,Physician,India
+SYN-ADR-00172,2026-01-20,25,Female,Metformin,20 mg,Intravenous,Hypertension,Nausea,0,Yes,Other medically important condition,Known,Not recovered,Unknown,Negative,Consumer,India
+SYN-ADR-00173,2026-04-28,79,Male,Atorvastatin,5 mg,Intravenous,Pain,Myalgia,21,No,Not serious,Known,Unknown,Negative,Not done,Pharmacist,India
+SYN-ADR-00174,2026-05-06,45,Female,Atorvastatin,500 mg,Oral,Anxiety,Myalgia,8,No,Not serious,Known,Recovering,Positive,Not done,Consumer,India
+SYN-ADR-00175,2026-08-16,78,Female,Sertraline,10 mg,Intravenous,Infection,Dizziness,20,No,Not serious,Known,Recovered,Positive,Positive,Physician,India
+SYN-ADR-00176,2026-02-26,54,Unknown,Losartan,5 mg,Intravenous,Hypertension,Fatigue,12,No,Not serious,Unexpected,Recovering,Negative,Positive,Pharmacist,India
+SYN-ADR-00177,2026-05-15,71,Female,Omeprazole,10 mg,Intravenous,Hypertension,Headache,17,No,Not serious,Known,Recovered,Positive,Positive,Consumer,India
+SYN-ADR-00178,2026-05-20,37,Female,Metformin,10 mg,Oral,Infection,Nausea,30,Yes,Hospitalisation,Known,Recovering,Negative,Not done,Physician,India
+SYN-ADR-00179,2026-03-03,87,Female,Atorvastatin,500 mg,Oral,Infection,Myalgia,35,Yes,Other medically important condition,Known,Recovered,Unknown,Positive,Pharmacist,India
+SYN-ADR-00180,2026-03-17,82,Male,Amoxicillin,500 mg,Intravenous,Diabetes,Rash,31,No,Not serious,Known,Unknown,Negative,Not done,Consumer,India
+SYN-ADR-00181,2026-05-22,43,Male,Atorvastatin,500 mg,Intravenous,Diabetes,Myalgia,0,No,Not serious,Known,Not recovered,Unknown,Not done,Physician,India
+SYN-ADR-00182,2026-08-01,44,Female,Omeprazole,5 mg,Oral,Diabetes,Headache,1,No,Not serious,Known,Recovered,Negative,Negative,Consumer,India
+SYN-ADR-00183,2026-04-25,43,Female,Amlodipine,10 mg,Oral,Anxiety,Peripheral oedema,9,Yes,Other medically important condition,Known,Recovered,Negative,Negative,Pharmacist,India
+SYN-ADR-00184,2026-04-14,61,Female,Amoxicillin,20 mg,Intravenous,Infection,Rash,4,No,Not serious,Known,Not recovered,Negative,Negative,Pharmacist,India
+SYN-ADR-00185,2026-03-18,76,Unknown,Amlodipine,5 mg,Oral,Pain,Peripheral oedema,22,No,Not serious,Known,Unknown,Negative,Positive,Consumer,India
+SYN-ADR-00186,2026-08-13,77,Male,Losartan,5 mg,Intravenous,Hypertension,Fatigue,1,No,Not serious,Unexpected,Not recovered,Positive,Not done,Consumer,India
+SYN-ADR-00187,2026-06-06,19,Female,Losartan,5 mg,Oral,Anxiety,Fatigue,4,No,Not serious,Unexpected,Not recovered,Positive,Not done,Pharmacist,India
+SYN-ADR-00188,2026-05-13,77,Unknown,Amlodipine,5 mg,Intravenous,Anxiety,Peripheral oedema,33,No,Not serious,Known,Not recovered,Positive,Not done,Physician,India
+SYN-ADR-00189,2026-07-10,20,Female,Atorvastatin,5 mg,Intravenous,Hypertension,Myalgia,11,No,Not serious,Known,Not recovered,Positive,Not done,Pharmacist,India
+SYN-ADR-00190,2026-04-21,79,Male,Sertraline,500 mg,Intravenous,Hypertension,Dizziness,17,Yes,Hospitalisation,Known,Recovering,Positive,Not done,Pharmacist,India
+SYN-ADR-00191,2026-03-04,34,Female,Omeprazole,500 mg,Intravenous,Pain,Headache,21,No,Not serious,Known,Recovering,Unknown,Negative,Pharmacist,India
+SYN-ADR-00192,2026-07-16,51,Unknown,Omeprazole,500 mg,Oral,Pain,Headache,29,No,Not serious,Known,Not recovered,Positive,Positive,Pharmacist,India
+SYN-ADR-00193,2026-05-16,18,Male,Atorvastatin,5 mg,Oral,Infection,Myalgia,35,Yes,Other medically important condition,Known,Unknown,Positive,Positive,Physician,India
+SYN-ADR-00194,2026-05-15,55,Female,Omeprazole,5 mg,Intravenous,Pain,Headache,0,No,Not serious,Known,Recovered,Negative,Negative,Consumer,India
+SYN-ADR-00195,2026-06-14,61,Male,Atorvastatin,10 mg,Oral,Diabetes,Myalgia,28,No,Not serious,Known,Not recovered,Positive,Not done,Pharmacist,India
+SYN-ADR-00196,2026-05-15,40,Unknown,Losartan,5 mg,Oral,Diabetes,Fatigue,7,No,Not serious,Unexpected,Recovered,Positive,Positive,Consumer,India
+SYN-ADR-00197,2026-05-21,73,Unknown,Amlodipine,10 mg,Oral,Hypertension,Peripheral oedema,9,No,Not serious,Known,Recovered,Unknown,Not done,Pharmacist,India
+SYN-ADR-00198,2026-01-08,70,Unknown,Ciprofloxacin,500 mg,Oral,Infection,Tendon pain,2,Yes,Hospitalisation,Known,Unknown,Unknown,Not done,Pharmacist,India
+SYN-ADR-00199,2026-01-11,56,Female,Atorvastatin,20 mg,Intravenous,Pain,Myalgia,34,No,Not serious,Known,Recovered,Negative,Negative,Consumer,India
+SYN-ADR-00200,2026-06-21,46,Male,Losartan,500 mg,Intravenous,Pain,Fatigue,27,No,Not serious,Unexpected,Not recovered,Unknown,Not done,Pharmacist,India
+SYN-ADR-00201,2026-05-25,57,Male,Sertraline,500 mg,Intravenous,Diabetes,Dizziness,13,No,Not serious,Known,Recovering,Unknown,Not done,Pharmacist,India
+SYN-ADR-00202,2026-08-14,29,Female,Losartan,10 mg,Intravenous,Anxiety,Fatigue,19,No,Not serious,Unexpected,Unknown,Negative,Negative,Consumer,India
+SYN-ADR-00203,2026-01-24,56,Male,Losartan,10 mg,Intravenous,Pain,Fatigue,34,No,Not serious,Unexpected,Not recovered,Positive,Not done,Physician,India
+SYN-ADR-00204,2026-06-21,73,Unknown,Sertraline,5 mg,Intravenous,Infection,Dizziness,28,No,Not serious,Known,Recovering,Negative,Positive,Consumer,India
+SYN-ADR-00205,2026-06-05,67,Female,Omeprazole,10 mg,Oral,Infection,Headache,21,No,Not serious,Known,Recovering,Negative,Negative,Physician,India
+SYN-ADR-00206,2026-03-11,30,Male,Amoxicillin,5 mg,Oral,Hypertension,Rash,5,No,Not serious,Known,Recovered,Negative,Negative,Consumer,India
+SYN-ADR-00207,2026-05-25,61,Female,Metformin,10 mg,Intravenous,Infection,Nausea,11,Yes,Other medically important condition,Known,Recovered,Negative,Positive,Consumer,India
+SYN-ADR-00208,2026-02-05,75,Female,Amlodipine,10 mg,Intravenous,Diabetes,Peripheral oedema,11,No,Not serious,Known,Recovering,Unknown,Negative,Physician,India
+SYN-ADR-00209,2026-03-31,21,Unknown,Amlodipine,10 mg,Intravenous,Infection,Peripheral oedema,34,No,Not serious,Known,Unknown,Unknown,Negative,Consumer,India
+SYN-ADR-00210,2026-03-23,22,Female,Amlodipine,10 mg,Intravenous,Anxiety,Peripheral oedema,12,No,Not serious,Known,Unknown,Positive,Negative,Consumer,India
+SYN-ADR-00211,2026-07-29,85,Male,Omeprazole,5 mg,Intravenous,Hypertension,Headache,16,No,Not serious,Known,Unknown,Unknown,Not done,Physician,India
+SYN-ADR-00212,2026-03-05,37,Male,Omeprazole,500 mg,Intravenous,Pain,Headache,28,Yes,Hospitalisation,Known,Not recovered,Unknown,Negative,Pharmacist,India
+SYN-ADR-00213,2026-04-08,67,Unknown,Amlodipine,5 mg,Oral,Hypertension,Peripheral oedema,35,No,Not serious,Known,Recovered,Negative,Not done,Physician,India
+SYN-ADR-00214,2026-05-05,57,Female,Omeprazole,20 mg,Oral,Infection,Headache,1,No,Not serious,Known,Recovering,Negative,Positive,Physician,India
+SYN-ADR-00215,2026-01-06,66,Unknown,Atorvastatin,10 mg,Intravenous,Pain,Myalgia,34,Yes,Other medically important condition,Known,Recovering,Unknown,Not done,Consumer,India
+SYN-ADR-00216,2026-01-18,52,Male,Metformin,500 mg,Oral,Pain,Nausea,22,No,Not serious,Known,Recovering,Unknown,Not done,Physician,India
+SYN-ADR-00217,2026-07-16,75,Unknown,Amlodipine,20 mg,Intravenous,Diabetes,Peripheral oedema,25,No,Not serious,Known,Recovered,Negative,Negative,Consumer,India
+SYN-ADR-00218,2026-03-05,21,Female,Omeprazole,10 mg,Intravenous,Anxiety,Headache,6,Yes,Hospitalisation,Known,Recovered,Negative,Negative,Physician,India
+SYN-ADR-00219,2026-07-03,85,Unknown,Omeprazole,500 mg,Intravenous,Anxiety,Headache,3,No,Not serious,Known,Recovering,Unknown,Positive,Physician,India
+SYN-ADR-00220,2026-07-21,61,Male,Ciprofloxacin,10 mg,Oral,Diabetes,Tendon pain,35,No,Not serious,Known,Unknown,Unknown,Not done,Pharmacist,India
+SYN-ADR-00221,2026-02-21,83,Male,Amoxicillin,10 mg,Oral,Hypertension,Rash,31,No,Not serious,Known,Recovering,Unknown,Not done,Pharmacist,India
+SYN-ADR-00222,2026-03-07,38,Female,Omeprazole,10 mg,Intravenous,Anxiety,Headache,23,No,Not serious,Known,Unknown,Unknown,Positive,Physician,India
+SYN-ADR-00223,2026-05-13,83,Female,Sertraline,5 mg,Intravenous,Hypertension,Dizziness,19,No,Not serious,Known,Not recovered,Positive,Positive,Pharmacist,India
+SYN-ADR-00224,2026-07-26,67,Male,Amoxicillin,500 mg,Intravenous,Infection,Rash,18,No,Not serious,Known,Recovering,Negative,Negative,Consumer,India
+SYN-ADR-00225,2026-06-26,71,Female,Amoxicillin,20 mg,Oral,Pain,Rash,28,No,Not serious,Known,Not recovered,Negative,Negative,Physician,India
+SYN-ADR-00226,2026-08-18,64,Unknown,Omeprazole,500 mg,Oral,Infection,Headache,7,No,Not serious,Known,Unknown,Negative,Positive,Consumer,India
+SYN-ADR-00227,2026-05-19,46,Unknown,Amlodipine,10 mg,Oral,Pain,Peripheral oedema,16,No,Not serious,Known,Not recovered,Unknown,Not done,Physician,India
+SYN-ADR-00228,2026-03-14,64,Female,Losartan,5 mg,Oral,Diabetes,Fatigue,17,No,Not serious,Unexpected,Unknown,Unknown,Positive,Pharmacist,India
+SYN-ADR-00229,2026-05-06,62,Female,Ciprofloxacin,20 mg,Intravenous,Hypertension,Tendon pain,5,No,Not serious,Known,Recovering,Unknown,Negative,Consumer,India
+SYN-ADR-00230,2026-01-13,44,Unknown,Amoxicillin,5 mg,Intravenous,Diabetes,Rash,27,No,Not serious,Known,Unknown,Positive,Positive,Physician,India
+SYN-ADR-00231,2026-03-27,22,Unknown,Amoxicillin,500 mg,Intravenous,Diabetes,Rash,8,No,Not serious,Known,Unknown,Unknown,Positive,Consumer,India
+SYN-ADR-00232,2026-03-29,53,Female,Metformin,500 mg,Oral,Pain,Nausea,14,No,Not serious,Known,Unknown,Unknown,Not done,Pharmacist,India
+SYN-ADR-00233,2026-08-19,77,Female,Metformin,5 mg,Oral,Pain,Nausea,13,No,Not serious,Known,Unknown,Unknown,Negative,Physician,India
+SYN-ADR-00234,2026-04-13,80,Female,Metformin,5 mg,Intravenous,Diabetes,Nausea,2,No,Not serious,Known,Not recovered,Negative,Negative,Pharmacist,India
+SYN-ADR-00235,2026-07-06,18,Female,Losartan,20 mg,Intravenous,Pain,Fatigue,1,No,Not serious,Unexpected,Recovering,Positive,Positive,Physician,India
+SYN-ADR-00236,2026-03-15,48,Female,Losartan,20 mg,Intravenous,Hypertension,Fatigue,8,No,Not serious,Unexpected,Recovering,Negative,Not done,Consumer,India
+SYN-ADR-00237,2026-04-10,42,Female,Sertraline,5 mg,Intravenous,Diabetes,Dizziness,1,No,Not serious,Known,Unknown,Positive,Negative,Consumer,India
+SYN-ADR-00238,2026-04-20,24,Male,Amoxicillin,20 mg,Intravenous,Infection,Rash,0,No,Not serious,Known,Recovering,Negative,Negative,Pharmacist,India
+SYN-ADR-00239,2026-07-16,73,Unknown,Ciprofloxacin,5 mg,Oral,Infection,Tendon pain,16,No,Not serious,Known,Recovered,Negative,Negative,Physician,India
+SYN-ADR-00240,2026-01-16,43,Female,Sertraline,10 mg,Intravenous,Anxiety,Dizziness,29,No,Not serious,Known,Unknown,Unknown,Not done,Consumer,India
+SYN-ADR-00241,2026-06-14,42,Male,Atorvastatin,20 mg,Intravenous,Hypertension,Myalgia,11,No,Not serious,Known,Recovering,Negative,Negative,Consumer,India
+SYN-ADR-00242,2026-03-18,57,Female,Losartan,20 mg,Oral,Anxiety,Fatigue,5,Yes,Other medically important condition,Unexpected,Recovered,Positive,Not done,Consumer,India
+SYN-ADR-00243,2026-08-24,33,Unknown,Atorvastatin,10 mg,Intravenous,Diabetes,Myalgia,1,No,Not serious,Known,Recovering,Positive,Negative,Physician,India
+SYN-ADR-00244,2026-03-17,63,Unknown,Ciprofloxacin,20 mg,Intravenous,Anxiety,Tendon pain,29,No,Not serious,Known,Recovered,Positive,Not done,Physician,India
+SYN-ADR-00245,2026-07-04,56,Male,Omeprazole,10 mg,Oral,Anxiety,Headache,2,No,Not serious,Known,Unknown,Negative,Negative,Physician,India
+SYN-ADR-00246,2026-01-07,42,Unknown,Sertraline,20 mg,Oral,Diabetes,Dizziness,6,No,Not serious,Known,Recovering,Unknown,Not done,Consumer,India
+SYN-ADR-00247,2026-07-07,84,Unknown,Atorvastatin,500 mg,Oral,Hypertension,Myalgia,24,No,Not serious,Known,Recovering,Unknown,Negative,Consumer,India
+SYN-ADR-00248,2026-07-13,65,Unknown,Ciprofloxacin,20 mg,Intravenous,Diabetes,Tendon pain,22,No,Not serious,Known,Unknown,Unknown,Positive,Pharmacist,India
+SYN-ADR-00249,2026-07-02,24,Male,Ciprofloxacin,5 mg,Oral,Diabetes,Tendon pain,5,No,Not serious,Known,Recovering,Positive,Not done,Consumer,India
+SYN-ADR-00250,2026-08-12,22,Female,Amoxicillin,10 mg,Oral,Diabetes,Rash,31,No,Not serious,Known,Unknown,Negative,Not done,Pharmacist,India
+SYN-ADR-00251,2026-05-06,45,Male,Metformin,10 mg,Intravenous,Pain,Nausea,22,No,Not serious,Known,Recovered,Unknown,Not done,Consumer,India
+SYN-ADR-00252,2026-04-25,64,Male,Losartan,10 mg,Intravenous,Pain,Fatigue,20,No,Not serious,Unexpected,Unknown,Negative,Not done,Physician,India
+SYN-ADR-00253,2026-06-09,82,Unknown,Atorvastatin,10 mg,Oral,Pain,Myalgia,18,No,Not serious,Known,Unknown,Unknown,Positive,Pharmacist,India
+SYN-ADR-00254,2026-04-10,67,Unknown,Ciprofloxacin,5 mg,Oral,Pain,Tendon pain,27,Yes,Other medically important condition,Known,Recovering,Negative,Negative,Consumer,India
+SYN-ADR-00255,2026-04-30,58,Female,Losartan,20 mg,Oral,Infection,Fatigue,17,No,Not serious,Unexpected,Not recovered,Negative,Not done,Pharmacist,India
+SYN-ADR-00256,2026-06-04,29,Female,Losartan,10 mg,Oral,Diabetes,Fatigue,30,No,Not serious,Unexpected,Recovering,Positive,Positive,Consumer,India
+SYN-ADR-00257,2026-04-13,73,Male,Ciprofloxacin,20 mg,Intravenous,Infection,Tendon pain,15,No,Not serious,Known,Recovered,Negative,Not done,Consumer,India
+SYN-ADR-00258,2026-03-22,60,Male,Amlodipine,500 mg,Oral,Diabetes,Peripheral oedema,17,Yes,Hospitalisation,Known,Recovered,Unknown,Positive,Pharmacist,India
+SYN-ADR-00259,2026-04-17,76,Unknown,Atorvastatin,500 mg,Intravenous,Pain,Myalgia,8,No,Not serious,Known,Not recovered,Positive,Positive,Physician,India
+SYN-ADR-00260,2026-03-12,82,Female,Atorvastatin,500 mg,Oral,Diabetes,Myalgia,12,Yes,Hospitalisation,Known,Unknown,Positive,Negative,Physician,India
+SYN-ADR-00261,2026-01-07,29,Male,Losartan,10 mg,Intravenous,Infection,Fatigue,15,No,Not serious,Unexpected,Recovered,Positive,Negative,Pharmacist,India
+SYN-ADR-00262,2026-07-23,46,Female,Amlodipine,20 mg,Oral,Infection,Peripheral oedema,6,Yes,Other medically important condition,Known,Unknown,Negative,Positive,Physician,India
+SYN-ADR-00263,2026-06-18,83,Female,Sertraline,500 mg,Oral,Infection,Dizziness,1,No,Not serious,Known,Recovered,Negative,Not done,Consumer,India
+SYN-ADR-00264,2026-02-21,53,Male,Metformin,500 mg,Intravenous,Hypertension,Nausea,12,No,Not serious,Known,Recovering,Unknown,Not done,Pharmacist,India
+SYN-ADR-00265,2026-06-25,63,Male,Omeprazole,20 mg,Oral,Anxiety,Headache,3,No,Not serious,Known,Recovering,Positive,Negative,Physician,India
+SYN-ADR-00266,2026-01-20,35,Unknown,Amoxicillin,20 mg,Oral,Infection,Rash,20,Yes,Other medically important condition,Known,Not recovered,Unknown,Positive,Pharmacist,India
+SYN-ADR-00267,2026-05-29,34,Unknown,Amlodipine,20 mg,Oral,Anxiety,Peripheral oedema,5,No,Not serious,Known,Not recovered,Negative,Negative,Pharmacist,India
+SYN-ADR-00268,2026-07-18,53,Male,Amoxicillin,10 mg,Oral,Infection,Rash,2,No,Not serious,Known,Unknown,Positive,Positive,Consumer,India
+SYN-ADR-00269,2026-07-27,30,Unknown,Sertraline,500 mg,Oral,Anxiety,Dizziness,17,No,Not serious,Known,Unknown,Positive,Negative,Pharmacist,India
+SYN-ADR-00270,2026-06-26,41,Male,Atorvastatin,10 mg,Intravenous,Anxiety,Myalgia,32,No,Not serious,Known,Recovered,Unknown,Not done,Pharmacist,India
+SYN-ADR-00271,2026-01-19,24,Female,Amoxicillin,5 mg,Intravenous,Pain,Rash,20,No,Not serious,Known,Recovering,Unknown,Positive,Pharmacist,India
+SYN-ADR-00272,2026-05-21,74,Female,Losartan,5 mg,Intravenous,Hypertension,Fatigue,32,Yes,Hospitalisation,Unexpected,Recovering,Positive,Not done,Pharmacist,India
+SYN-ADR-00273,2026-07-31,54,Male,Sertraline,10 mg,Intravenous,Infection,Dizziness,12,Yes,Hospitalisation,Known,Recovering,Negative,Negative,Pharmacist,India
+SYN-ADR-00274,2026-01-28,36,Unknown,Atorvastatin,10 mg,Oral,Hypertension,Myalgia,28,No,Not serious,Known,Not recovered,Unknown,Not done,Pharmacist,India
+SYN-ADR-00275,2026-03-26,30,Male,Losartan,10 mg,Oral,Diabetes,Fatigue,21,No,Not serious,Unexpected,Unknown,Unknown,Negative,Pharmacist,India
+SYN-ADR-00276,2026-08-17,32,Unknown,Atorvastatin,500 mg,Oral,Pain,Myalgia,28,No,Not serious,Known,Not recovered,Negative,Positive,Pharmacist,India
+SYN-ADR-00277,2026-01-02,61,Male,Amlodipine,500 mg,Intravenous,Infection,Peripheral oedema,19,No,Not serious,Known,Unknown,Negative,Negative,Physician,India
+SYN-ADR-00278,2026-08-08,53,Unknown,Amoxicillin,20 mg,Intravenous,Diabetes,Rash,6,No,Not serious,Known,Recovered,Negative,Not done,Pharmacist,India
+SYN-ADR-00279,2026-04-22,24,Unknown,Ciprofloxacin,500 mg,Oral,Hypertension,Tendon pain,3,No,Not serious,Known,Recovering,Unknown,Positive,Consumer,India
+SYN-ADR-00280,2026-03-16,43,Male,Sertraline,5 mg,Oral,Anxiety,Dizziness,22,No,Not serious,Known,Not recovered,Negative,Negative,Physician,India
+SYN-ADR-00281,2026-07-03,77,Female,Sertraline,5 mg,Oral,Pain,Dizziness,14,Yes,Other medically important condition,Known,Recovering,Unknown,Positive,Physician,India
+SYN-ADR-00282,2026-07-03,51,Male,Metformin,500 mg,Oral,Anxiety,Nausea,13,No,Not serious,Known,Unknown,Unknown,Positive,Consumer,India
+SYN-ADR-00283,2026-07-01,30,Female,Losartan,20 mg,Oral,Pain,Fatigue,28,No,Not serious,Unexpected,Unknown,Negative,Not done,Pharmacist,India
+SYN-ADR-00284,2026-05-24,52,Male,Sertraline,10 mg,Intravenous,Diabetes,Dizziness,6,No,Not serious,Known,Not recovered,Positive,Positive,Consumer,India
+SYN-ADR-00285,2026-06-05,45,Female,Amlodipine,5 mg,Intravenous,Diabetes,Peripheral oedema,1,No,Not serious,Known,Recovered,Positive,Not done,Pharmacist,India
+SYN-ADR-00286,2026-05-12,62,Male,Atorvastatin,10 mg,Intravenous,Pain,Myalgia,35,No,Not serious,Known,Unknown,Unknown,Positive,Physician,India
+SYN-ADR-00287,2026-04-11,39,Male,Amlodipine,5 mg,Intravenous,Infection,Peripheral oedema,17,No,Not serious,Known,Not recovered,Unknown,Positive,Pharmacist,India
+SYN-ADR-00288,2026-06-07,38,Male,Omeprazole,10 mg,Intravenous,Anxiety,Headache,27,No,Not serious,Known,Recovered,Negative,Not done,Pharmacist,India
+SYN-ADR-00289,2026-01-08,59,Unknown,Sertraline,10 mg,Oral,Diabetes,Dizziness,24,No,Not serious,Known,Not recovered,Unknown,Positive,Consumer,India
+SYN-ADR-00290,2026-05-19,60,Female,Amlodipine,5 mg,Oral,Hypertension,Peripheral oedema,25,No,Not serious,Known,Recovering,Negative,Negative,Consumer,India
+SYN-ADR-00291,2026-02-28,21,Female,Ciprofloxacin,10 mg,Oral,Pain,Tendon pain,24,Yes,Hospitalisation,Known,Recovering,Positive,Not done,Physician,India
+SYN-ADR-00292,2026-03-24,56,Unknown,Omeprazole,10 mg,Intravenous,Pain,Headache,24,No,Not serious,Known,Unknown,Negative,Positive,Consumer,India
+SYN-ADR-00293,2026-01-10,66,Female,Atorvastatin,500 mg,Intravenous,Hypertension,Myalgia,15,No,Not serious,Known,Recovered,Unknown,Positive,Physician,India
+SYN-ADR-00294,2026-01-11,58,Female,Ciprofloxacin,5 mg,Oral,Diabetes,Tendon pain,31,No,Not serious,Known,Not recovered,Positive,Negative,Pharmacist,India
+SYN-ADR-00295,2026-07-10,68,Unknown,Amlodipine,10 mg,Oral,Diabetes,Peripheral oedema,25,No,Not serious,Known,Recovered,Unknown,Not done,Consumer,India
+SYN-ADR-00296,2026-01-04,53,Male,Metformin,10 mg,Oral,Diabetes,Nausea,34,No,Not serious,Known,Not recovered,Negative,Positive,Pharmacist,India
+SYN-ADR-00297,2026-01-19,38,Male,Metformin,5 mg,Oral,Pain,Nausea,35,No,Not serious,Known,Recovered,Unknown,Positive,Pharmacist,India
+SYN-ADR-00298,2026-02-18,49,Female,Amlodipine,10 mg,Intravenous,Anxiety,Peripheral oedema,14,No,Not serious,Known,Recovered,Positive,Negative,Pharmacist,India
+SYN-ADR-00299,2026-02-14,59,Male,Amlodipine,10 mg,Oral,Anxiety,Peripheral oedema,13,No,Not serious,Known,Recovered,Positive,Negative,Consumer,India
+SYN-ADR-00300,2026-02-09,85,Female,Amoxicillin,10 mg,Intravenous,Anxiety,Rash,29,No,Not serious,Known,Not recovered,Negative,Positive,Pharmacist,India
+SYN-ADR-00301,2026-05-23,23,Unknown,Losartan,5 mg,Intravenous,Infection,Fatigue,27,No,Not serious,Unexpected,Not recovered,Positive,Negative,Pharmacist,India
+SYN-ADR-00302,2026-04-22,49,Female,Metformin,10 mg,Oral,Infection,Nausea,3,No,Not serious,Known,Recovering,Positive,Not done,Pharmacist,India
+SYN-ADR-00303,2026-06-02,31,Male,Metformin,500 mg,Intravenous,Diabetes,Nausea,21,No,Not serious,Known,Not recovered,Unknown,Negative,Consumer,India
+SYN-ADR-00304,2026-05-11,62,Male,Sertraline,20 mg,Intravenous,Hypertension,Dizziness,7,Yes,Other medically important condition,Known,Recovering,Positive,Negative,Consumer,India
+SYN-ADR-00305,2026-05-21,59,Unknown,Omeprazole,10 mg,Intravenous,Hypertension,Headache,19,No,Not serious,Known,Unknown,Positive,Negative,Pharmacist,India
+SYN-ADR-00306,2026-08-17,69,Female,Amoxicillin,500 mg,Intravenous,Infection,Rash,1,No,Not serious,Known,Recovering,Unknown,Not done,Consumer,India
+SYN-ADR-00307,2026-04-14,34,Unknown,Amoxicillin,10 mg,Intravenous,Infection,Rash,21,No,Not serious,Known,Not recovered,Negative,Not done,Consumer,India
+SYN-ADR-00308,2026-08-20,45,Unknown,Sertraline,500 mg,Oral,Anxiety,Dizziness,34,No,Not serious,Known,Recovered,Unknown,Positive,Physician,India
+SYN-ADR-00309,2026-08-09,83,Female,Sertraline,20 mg,Oral,Pain,Dizziness,11,Yes,Other medically important condition,Known,Recovered,Positive,Not done,Physician,India
+SYN-ADR-00310,2026-02-05,34,Unknown,Sertraline,500 mg,Intravenous,Pain,Dizziness,32,No,Not serious,Known,Not recovered,Negative,Positive,Consumer,India
+SYN-ADR-00311,2026-06-30,34,Female,Ciprofloxacin,500 mg,Oral,Diabetes,Tendon pain,18,No,Not serious,Known,Recovered,Positive,Negative,Pharmacist,India
+SYN-ADR-00312,2026-08-08,86,Male,Ciprofloxacin,500 mg,Oral,Infection,Tendon pain,33,No,Not serious,Known,Recovering,Negative,Not done,Pharmacist,India
+SYN-ADR-00313,2026-06-24,38,Male,Losartan,500 mg,Oral,Hypertension,Fatigue,17,No,Not serious,Unexpected,Not recovered,Positive,Positive,Physician,India
+SYN-ADR-00314,2026-06-11,34,Female,Omeprazole,5 mg,Oral,Diabetes,Headache,28,No,Not serious,Known,Unknown,Negative,Not done,Consumer,India
+SYN-ADR-00315,2026-07-06,46,Female,Atorvastatin,5 mg,Intravenous,Anxiety,Myalgia,17,No,Not serious,Known,Not recovered,Negative,Not done,Physician,India
+SYN-ADR-00316,2026-05-18,52,Female,Amoxicillin,20 mg,Intravenous,Hypertension,Rash,23,No,Not serious,Known,Recovered,Unknown,Positive,Physician,India
+SYN-ADR-00317,2026-01-01,18,Male,Atorvastatin,500 mg,Intravenous,Infection,Myalgia,10,No,Not serious,Known,Recovering,Unknown,Positive,Pharmacist,India
+SYN-ADR-00318,2026-06-12,59,Female,Metformin,5 mg,Intravenous,Anxiety,Nausea,19,No,Not serious,Known,Recovering,Negative,Not done,Pharmacist,India
+SYN-ADR-00319,2026-05-04,85,Male,Omeprazole,20 mg,Oral,Hypertension,Headache,8,No,Not serious,Known,Not recovered,Negative,Negative,Physician,India
+SYN-ADR-00320,2026-07-08,50,Female,Amoxicillin,5 mg,Oral,Pain,Rash,4,No,Not serious,Known,Recovered,Negative,Negative,Consumer,India
