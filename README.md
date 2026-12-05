@@ -27,7 +27,7 @@ workora-pharmacovigilance-internship/
 ├── Task05_Severity_Classification/     ✅ PDF ready (signed)
 ├── Task06_ICSR/                        ✅ PDF ready (signed)
 ├── Task07_Risk_Management_Plan/        ✅ PDF ready (signed)
-├── Task08_PSMF_Summary/                ⬜ Pending
+├── Task08_PSMF_Summary/                ✅ PDF ready (signed — Final Capstone!)
 ├── calendar_reminders.ics     ← import to Google Calendar for daily reminders
 └── TASK_TRACKER.md            ← 30-day plan, one task focus per day
 ```
@@ -47,8 +47,8 @@ workora-pharmacovigilance-internship/
 | 5 | Severity & Case Classification (ICH E2A) | Task05_Severity_Classification | ✅ PDF ready (signed) | 28 Nov 2026 |
 | 6 | Individual Case Safety Report (ICSR + MedDRA) | Task06_ICSR | ✅ PDF ready (signed) | 30 Nov 2026 |
 | 7 | Risk Management Plan (RMP) | Task07_Risk_Management_Plan | ✅ PDF ready (signed) | 30 Nov 2026 |
-| 8 | Final PSMF Summary | Task08_PSMF_Summary | ⬜ Pending | 15 Dec 2026 |
-| — | Buffer / review / submit all on Workora | — | ⬜ | 16–20 Dec 2026 |
+| 8 | Final PSMF Summary | Task08_PSMF_Summary | ✅ PDF ready (signed) | 05 Dec 2026 |
+| — | Buffer / review / submit all on Workora | — | 🎯 Ready for Final Submission | 05–20 Dec 2026 |
 
 Full day-by-day plan: see [TASK_TRACKER.md](TASK_TRACKER.md). Calendar reminders: import [calendar_reminders.ics](calendar_reminders.ics) into Google Calendar.
 

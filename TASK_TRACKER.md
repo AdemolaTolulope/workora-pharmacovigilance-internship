@@ -20,12 +20,12 @@ Rule: **One main task per day.** Even if you finish early, use the rest of the d
 | Wed 02 Dec | Day 12 | Task 6 submit confirmation | Ready | `Task06: final` |
 | Thu 03 Dec | Day 13 | Buffer | — | `chore: progress update` |
 | Fri 04 Dec | Day 14 | **Task 7: RMP** — review & submit on Workora | ✅ PDF ready (signed, 320 reports) | `Task07: RMP draft` |
-| Sat 05 Dec | Day 15 | Task 7 polish | — | `Task07: polish` |
-| Sun 06 Dec | Day 16 | Buffer | — | `chore: progress update` |
-| Mon 07 Dec | Day 17 | Task 7 final + submit | Submitted | `Task07: final` |
-| Tue 08 Dec | Day 18 | **Task 8: PSMF** — QPPV, database, SOPs, audit history | PSMF summary PDF | `Task08: PSMF draft` |
-| Wed 09 Dec | Day 19 | Task 8 polish | — | `Task08: polish` |
-| Thu 10 Dec | Day 20 | Task 8 final + submit | Submitted | `Task08: final` |
+| Sat 05 Dec | Day 15 | **Task 8: PSMF (Completed Ahead of Schedule!)** — QPPV, 4 systems, 8 SOPs, CAPAs | ✅ PDF ready (signed, 8 sections) | `Task08: Final PSMF Summary` |
+| Sun 06 Dec | Day 16 | Buffer / Workora portal submission check | — | `chore: progress update` |
+| Mon 07 Dec | Day 17 | Task 7 & 8 submit confirmation on Workora | Ready | `docs: submission check` |
+| Tue 08 Dec | Day 18 | **Task 8: PSMF** — already complete & signed | ✅ Complete | — |
+| Wed 09 Dec | Day 19 | Portfolio review | — | — |
+| Thu 10 Dec | Day 20 | Verify all 8 milestones marked Submitted on Workora | All 8 complete | `docs: all 8 milestones complete` |
 | Fri 11 Dec | Day 21 | All tasks submitted check on Workora | Screenshot / list | `docs: submission checklist` |
 | Sat 12 Dec | Day 22 | Certificate claim prep | — | `docs: certificate prep` |
 | Sun 13 Dec | Day 23 | Buffer | — | `chore: progress update` |
